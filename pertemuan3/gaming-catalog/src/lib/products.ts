@@ -74,7 +74,7 @@ export const products: Product[] = [
     },
     description:
       "Rig high-end untuk gaming 4K ultra dan content creation. Dengan RTX 4080 Super, tidak ada game yang tidak bisa dijalankan.",
-    imageUrl: "/images/products/rig-gamma-ultra.jpg",
+    imageUrl: "/images/products/rig-gamma-ultra-v2.jpg",
   },
   {
     id: "rig-delta-beast",
@@ -110,7 +110,7 @@ export const products: Product[] = [
     },
     description:
       "PC gaming budget-friendly untuk pelajar dan pemula. Mampu menjalankan game eSports populer dengan FPS tinggi.",
-    imageUrl: "/images/products/rig-epsilon-stealth.jpg",
+    imageUrl: "/images/products/rig-epsilon-stealth-v2.jpg",
   },
   {
     id: "rig-zeta-creator",
@@ -129,7 +129,7 @@ export const products: Product[] = [
     },
     description:
       "Dioptimalkan untuk content creator: video editing 4K, 3D rendering, dan gaming berat. Dual storage untuk workflow yang lebih efisien.",
-    imageUrl: "/images/products/rig-zeta-creator.jpg",
+    imageUrl: "/images/products/rig-zeta-creator-v2.jpg",
   },
 ];
 
