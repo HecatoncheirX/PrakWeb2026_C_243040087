@@ -1,11 +1,6 @@
 import React, { useState } from 'react';
 
-/**
- * TransactionForm - Komponen formulir terkendali (controlled form)
- * Berisi input: keterangan, nominal, dan pilihan jenis (Pemasukan/Pengeluaran)
- */
 function TransactionForm({ onTambah }) {
-  // State untuk controlled form
   const [keterangan, setKeterangan] = useState('');
   const [nominal, setNominal] = useState('');
   const [jenis, setJenis] = useState('Pemasukan');
@@ -14,7 +9,6 @@ function TransactionForm({ onTambah }) {
   const handleSubmit = (e) => {
     e.preventDefault();
 
-    // Validasi input tidak boleh kosong
     if (!keterangan.trim()) {
       setError('Keterangan tidak boleh kosong.');
       return;
@@ -24,19 +18,16 @@ function TransactionForm({ onTambah }) {
       return;
     }
 
-    // Buat objek transaksi baru
     const transaksiBaru = {
       id: Date.now(),
       keterangan: keterangan.trim(),
-      nominal: nominal, // disimpan sebagai string, Number() dipakai saat kalkulasi
+      nominal: nominal,
       jenis: jenis,
       tanggal: new Date().toLocaleDateString('id-ID'),
     };
 
-    // Kirim ke parent (App.jsx)
     onTambah(transaksiBaru);
 
-    // Reset form
     setKeterangan('');
     setNominal('');
     setJenis('Pemasukan');

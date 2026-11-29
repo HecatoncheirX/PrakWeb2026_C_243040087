@@ -36,8 +36,7 @@ export const products: Product[] = [
     },
     description:
       "PC gaming entry-level terbaik untuk memulai perjalanan gaming Anda. Mampu menjalankan game AAA pada resolusi 1080p dengan setting High hingga Ultra.",
-    imageUrl:
-      "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=600&h=400&fit=crop&q=80",
+    imageUrl: "/images/products/rig-alpha-pro.jpg",
   },
   {
     id: "rig-beta-strike",
@@ -56,8 +55,7 @@ export const products: Product[] = [
     },
     description:
       "Performa mid-range yang mengesankan dengan RTX 4070. Ideal untuk gaming 1440p dan streaming simultan tanpa kompromi.",
-    imageUrl:
-      "https://images.unsplash.com/photo-1593640495253-23196b27a87f?w=600&h=400&fit=crop&q=80",
+    imageUrl: "/images/products/rig-beta-strike.jpg",
   },
   {
     id: "rig-gamma-ultra",
@@ -76,8 +74,7 @@ export const products: Product[] = [
     },
     description:
       "Rig high-end untuk gaming 4K ultra dan content creation. Dengan RTX 4080 Super, tidak ada game yang tidak bisa dijalankan.",
-    imageUrl:
-      "https://images.unsplash.com/photo-1696710257827-75e2e5954059?w=600&h=400&fit=crop&q=80",
+    imageUrl: "/images/products/rig-gamma-ultra.jpg",
   },
   {
     id: "rig-delta-beast",
@@ -96,8 +93,7 @@ export const products: Product[] = [
     },
     description:
       "Mesin paling bertenaga di kelas kami. Dirancang untuk gaming 4K/8K, VR, dan workstation profesional. Tidak ada kompromi.",
-    imageUrl:
-      "https://images.unsplash.com/photo-1555680202-c86f0e12f086?w=600&h=400&fit=crop&q=80",
+    imageUrl: "/images/products/rig-delta-beast.jpg",
   },
   {
     id: "rig-epsilon-stealth",
@@ -114,8 +110,7 @@ export const products: Product[] = [
     },
     description:
       "PC gaming budget-friendly untuk pelajar dan pemula. Mampu menjalankan game eSports populer dengan FPS tinggi.",
-    imageUrl:
-      "https://images.unsplash.com/photo-1729520126776-2235a6baa1f5?w=600&h=400&fit=crop&q=80",
+    imageUrl: "/images/products/rig-epsilon-stealth.jpg",
   },
   {
     id: "rig-zeta-creator",
@@ -134,8 +129,7 @@ export const products: Product[] = [
     },
     description:
       "Dioptimalkan untuk content creator: video editing 4K, 3D rendering, dan gaming berat. Dual storage untuk workflow yang lebih efisien.",
-    imageUrl:
-      "https://images.unsplash.com/photo-1783783197323-31f5291db6f7?w=600&h=400&fit=crop&q=80",
+    imageUrl: "/images/products/rig-zeta-creator.jpg",
   },
 ];
 

@@ -1,12 +1,6 @@
 import React from 'react';
 
-/**
- * SaldoDisplay - Komponen untuk menampilkan total saldo
- * Dihitung otomatis dari props transaksi
- */
 function SaldoDisplay({ transaksi }) {
-  // Hitung total saldo dari array transaksi
-  // Number() digunakan agar string tidak ter-concatenate
   const totalSaldo = transaksi.reduce((acc, item) => {
     if (item.jenis === 'Pemasukan') {
       return acc + Number(item.nominal);
@@ -15,12 +9,10 @@ function SaldoDisplay({ transaksi }) {
     }
   }, 0);
 
-  // Tentukan warna saldo berdasarkan positif/negatif
   const saldoStyle = {
     color: totalSaldo >= 0 ? '#16a34a' : '#dc2626',
   };
 
-  // Format angka menjadi format Rupiah
   const formatRupiah = (angka) => {
     return new Intl.NumberFormat('id-ID', {
       style: 'currency',

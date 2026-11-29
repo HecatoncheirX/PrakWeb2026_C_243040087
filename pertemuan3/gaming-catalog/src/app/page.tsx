@@ -12,7 +12,7 @@ export default function HomePage() {
         {/* Background image */}
         <div className="absolute inset-0 z-0">
           <Image
-            src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?w=1920&h=1080&fit=crop&q=80"
+            src="/images/products/hero-bg.jpg"
             alt="Gaming background"
             fill
             priority

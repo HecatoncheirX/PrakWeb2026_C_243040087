@@ -11,18 +11,8 @@ const nextConfig: NextConfig = {
       },
     },
   },
-  // Pindahkan dev indicator ke kanan bawah agar tidak mengganggu
   devIndicators: {
     position: "bottom-right",
-  },
-  // Izinkan gambar dari Unsplash
-  images: {
-    remotePatterns: [
-      {
-        protocol: "https",
-        hostname: "images.unsplash.com",
-      },
-    ],
   },
 };
 
