@@ -7,7 +7,7 @@ export default function HomePage() {
 
   return (
     <div>
-      {/* ─── Hero Section dengan background gambar ─── */}
+      {/* Hero Section dengan background gambar */}
       <section className="relative py-28 px-4 overflow-hidden min-h-[520px] flex items-center">
         {/* Background image */}
         <div className="absolute inset-0 z-0">
@@ -57,7 +57,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ─── Stats — tanpa emoji ─── */}
+      {/* Stats */}
       <section className="bg-gray-900 border-y border-gray-800 py-10">
         <div className="max-w-5xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
           {[
@@ -74,7 +74,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ─── Featured Products — dengan gambar ─── */}
+      {/* Featured Products */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="flex items-center justify-between mb-10">
           <div>

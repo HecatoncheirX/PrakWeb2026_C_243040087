@@ -5,11 +5,7 @@ import { useState } from "react";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
-import { Product, formatPrice } from "@/lib/products";
-
-interface ProductFilterProps {
-  products: Product[];
-}
+import { formatPrice } from "@/lib/products";
 
 const sortOptions = [
   { label: "Terbaru", value: "default" },
@@ -18,7 +14,7 @@ const sortOptions = [
   { label: "Nama A-Z", value: "name" },
 ];
 
-export default function ProductFilter({ products }: ProductFilterProps) {
+export default function ProductFilter({ products }) {
   const searchParams = useSearchParams();
   // Baca kategori aktif dari URL (di-set oleh CategorySidebar)
   const urlCategory = searchParams.get("category") ?? "";

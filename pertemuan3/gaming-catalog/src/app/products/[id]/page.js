@@ -8,7 +8,7 @@ export async function generateStaticParams() {
   return products.map((p) => ({ id: p.id }));
 }
 
-export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
+export async function generateMetadata({ params }) {
   const { id } = await params;
   const product = getProductById(id);
   if (!product) return { title: "Produk Tidak Ditemukan" };
@@ -19,10 +19,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
 }
 
 // Baris spesifikasi — tanpa emoji
-const specRows = (specs: {
-  cpu: string; gpu: string; ram: string;
-  storage: string; psu: string; case: string;
-}) => [
+const specRows = (specs) => [
   { label: "Processor", value: specs.cpu },
   { label: "Graphics Card", value: specs.gpu },
   { label: "Memory (RAM)", value: specs.ram },
@@ -31,12 +28,8 @@ const specRows = (specs: {
   { label: "Case / Casing", value: specs.case },
 ];
 
-export default async function ProductDetailPage({
-  params,
-}: {
-  params: Promise<{ id: string }>;
-}) {
-  const { id } = await params; // ✅ await params (Next.js 15+)
+export default async function ProductDetailPage({ params }) {
+  const { id } = await params; // await params (Next.js 15+)
   const product = getProductById(id);
 
   if (!product) {

@@ -20,9 +20,8 @@ export default function AboutPage() {
         </p>
       </div>
 
-      {/* ─── Kisah Kami, Misi Kami, dan Nilai Kami — disatukan ─── */}
+      {/* Kisah Kami, Misi Kami, dan Nilai Kami — disatukan */}
       <div className="bg-gray-900 border border-gray-700 rounded-3xl p-10 space-y-10">
-
         {/* Kisah Kami */}
         <div>
           <h2 className="text-2xl font-bold mb-3 text-white">Kisah Kami</h2>

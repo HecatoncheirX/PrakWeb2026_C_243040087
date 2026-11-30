@@ -7,7 +7,7 @@ export default function ContactPage() {
   const [form, setForm] = useState({ name: "", email: "", subject: "", message: "" });
   const [submitted, setSubmitted] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = (e) => {
     e.preventDefault();
     setSubmitted(true);
   };
@@ -70,7 +70,7 @@ export default function ContactPage() {
                     type={field.type}
                     required
                     placeholder={field.placeholder}
-                    value={form[field.id as keyof typeof form]}
+                    value={form[field.id]}
                     onChange={(e) => setForm({ ...form, [field.id]: e.target.value })}
                     className="w-full bg-gray-800 border border-gray-700 rounded-xl px-4 py-2.5 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-purple-500 transition-colors"
                   />

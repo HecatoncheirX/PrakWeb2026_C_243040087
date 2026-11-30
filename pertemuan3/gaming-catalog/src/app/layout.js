@@ -1,5 +1,4 @@
-// Root Layout - src/app/layout.tsx
-import type { Metadata } from "next";
+// Root Layout - src/app/layout.js
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
@@ -15,17 +14,13 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-export const metadata: Metadata = {
-  title: "GamingRig Store – Katalog PC Gaming Terbaik",
+export const metadata = {
+  title: "ReL GamesStore – Katalog PC Gaming Terbaik",
   description:
     "Temukan PC gaming impian Anda. Koleksi lengkap dari entry level hingga enthusiast grade.",
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }) {
   return (
     <html lang="id">
       <body

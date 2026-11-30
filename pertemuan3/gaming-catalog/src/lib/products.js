@@ -1,24 +1,4 @@
-export interface Product {
-  id: string;
-  name: string;
-  category: string;
-  price: number;
-  specs: {
-    cpu: string;
-    gpu: string;
-    ram: string;
-    storage: string;
-    psu: string;
-    case: string;
-  };
-  description: string;
-  badge?: string;
-  badgeColor?: string;
-  /** URL gambar produk dari Unsplash */
-  imageUrl: string;
-}
-
-export const products: Product[] = [
+export const products = [
   {
     id: "rig-alpha-pro",
     name: "RIG Alpha Pro",
@@ -133,11 +113,11 @@ export const products: Product[] = [
   },
 ];
 
-export function getProductById(id: string): Product | undefined {
+export function getProductById(id) {
   return products.find((p) => p.id === id);
 }
 
-export function formatPrice(price: number): string {
+export function formatPrice(price) {
   return new Intl.NumberFormat("id-ID", {
     style: "currency",
     currency: "IDR",
