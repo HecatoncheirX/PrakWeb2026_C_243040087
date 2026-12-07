@@ -1,0 +1,132 @@
+export const products = [
+  {
+    id: "rig-alpha-pro",
+    name: "RIG Alpha Pro",
+    category: "Entry Level",
+    price: 8500000,
+    tersedia: true,
+    badge: "Terlaris",
+    badgeColor: "bg-green-500",
+    specs: {
+      cpu: "Intel Core i5-12400F",
+      gpu: "NVIDIA RTX 3060 12GB",
+      ram: "16GB DDR4 3200MHz",
+      storage: "512GB NVMe SSD",
+      psu: "550W 80+ Bronze",
+      case: "Aerocool Cylon",
+    },
+    description:
+      "PC gaming entry-level terbaik untuk memulai perjalanan gaming Anda. Mampu menjalankan game AAA pada resolusi 1080p dengan setting High hingga Ultra.",
+    imageUrl: "/images/products/rig-alpha-pro.jpg",
+  },
+  {
+    id: "rig-beta-strike",
+    name: "RIG Beta Strike",
+    category: "Mid Range",
+    price: 14900000,
+    tersedia: true,
+    badge: "Best Value",
+    badgeColor: "bg-blue-500",
+    specs: {
+      cpu: "AMD Ryzen 5 7600X",
+      gpu: "NVIDIA RTX 4070 12GB",
+      ram: "32GB DDR5 5600MHz",
+      storage: "1TB NVMe SSD Gen4",
+      psu: "650W 80+ Gold",
+      case: "NZXT H510 Flow",
+    },
+    description:
+      "Performa mid-range yang mengesankan dengan RTX 4070. Ideal untuk gaming 1440p dan streaming simultan tanpa kompromi.",
+    imageUrl: "/images/products/rig-beta-strike.jpg",
+  },
+  {
+    id: "rig-gamma-ultra",
+    name: "RIG Gamma Ultra",
+    category: "High End",
+    price: 24500000,
+    tersedia: true,
+    badge: "Flagship",
+    badgeColor: "bg-purple-500",
+    specs: {
+      cpu: "Intel Core i7-14700K",
+      gpu: "NVIDIA RTX 4080 Super 16GB",
+      ram: "32GB DDR5 6000MHz",
+      storage: "2TB NVMe SSD Gen4",
+      psu: "850W 80+ Gold",
+      case: "Lian Li O11 Dynamic",
+    },
+    description:
+      "Rig high-end untuk gaming 4K ultra dan content creation. Dengan RTX 4080 Super, tidak ada game yang tidak bisa dijalankan.",
+    imageUrl: "/images/products/rig-gamma-ultra-v2.jpg",
+  },
+  {
+    id: "rig-delta-beast",
+    name: "RIG Delta Beast",
+    category: "Enthusiast",
+    price: 38000000,
+    tersedia: true,
+    badge: "Extreme",
+    badgeColor: "bg-red-500",
+    specs: {
+      cpu: "AMD Ryzen 9 7950X",
+      gpu: "NVIDIA RTX 4090 24GB",
+      ram: "64GB DDR5 6400MHz",
+      storage: "4TB NVMe SSD Gen5",
+      psu: "1000W 80+ Platinum",
+      case: "Corsair 7000X Airflow",
+    },
+    description:
+      "Mesin paling bertenaga di kelas kami. Dirancang untuk gaming 4K/8K, VR, dan workstation profesional. Tidak ada kompromi.",
+    imageUrl: "/images/products/rig-delta-beast.jpg",
+  },
+  {
+    id: "rig-epsilon-stealth",
+    name: "RIG Epsilon Stealth",
+    category: "Entry Level",
+    price: 6200000,
+    tersedia: false,
+    specs: {
+      cpu: "Intel Core i3-12100F",
+      gpu: "AMD RX 6600 8GB",
+      ram: "16GB DDR4 2666MHz",
+      storage: "256GB NVMe SSD",
+      psu: "500W 80+ Bronze",
+      case: "GameMax Ranger",
+    },
+    description:
+      "PC gaming budget-friendly untuk pelajar dan pemula. Mampu menjalankan game eSports populer dengan FPS tinggi.",
+    imageUrl: "/images/products/rig-epsilon-stealth-v2.jpg",
+  },
+  {
+    id: "rig-zeta-creator",
+    name: "RIG Zeta Creator",
+    category: "Creator",
+    price: 19800000,
+    tersedia: true,
+    badge: "Creator Pick",
+    badgeColor: "bg-yellow-500",
+    specs: {
+      cpu: "AMD Ryzen 7 7700X",
+      gpu: "NVIDIA RTX 4070 Ti 12GB",
+      ram: "64GB DDR5 5200MHz",
+      storage: "2TB NVMe SSD + 2TB HDD",
+      psu: "750W 80+ Gold",
+      case: "Fractal Design Meshify 2",
+    },
+    description:
+      "Dioptimalkan untuk content creator: video editing 4K, 3D rendering, dan gaming berat. Dual storage untuk workflow yang lebih efisien.",
+    imageUrl: "/images/products/rig-zeta-creator-v2.jpg",
+  },
+];
+
+export function getProductById(id) {
+  return products.find((p) => p.id === id);
+}
+
+export function formatPrice(price) {
+  return new Intl.NumberFormat("id-ID", {
+    style: "currency",
+    currency: "IDR",
+    minimumFractionDigits: 0,
+  }).format(price);
+}
