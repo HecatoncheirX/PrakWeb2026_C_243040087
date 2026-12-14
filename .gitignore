@@ -20,8 +20,14 @@ dist-ssr/
 
 # Local env & logs
 .env
+.env*
+!.env.example
 *.local
 *.log
+
+# Report documents
+*.docx
+*.pdf
 
 # Editor & OS files
 .vscode/

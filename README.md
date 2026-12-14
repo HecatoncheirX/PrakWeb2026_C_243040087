@@ -11,10 +11,13 @@
 ```
 PrakWeb2026_C_243040087/
 ├── pertemuan1/
-│   └── (Projek Portofolio & Komponen React - Modul 1)
-└── pertemuan2/
-    ├── latihan2/
-    │   └── (Aplikasi Daftar Tugas Praktikum - Modul 2: State, Event, Form, useEffect, Filter, & Hapus Selesai)
-    └── tugas2/
-        └── (Folder Tugas 2 Modul 2)
+├── pertemuan2/
+│   ├── latihan2/
+│   └── tugas2/
+├── pertemuan3/
+│   └── gaming-catalog/
+├── pertemuan4/
+│   └── gaming-catalog/
+└── pertemuan5/
+    └── katalog-buku/
 ```
