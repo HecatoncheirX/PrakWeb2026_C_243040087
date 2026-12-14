@@ -3,9 +3,6 @@
 import { prisma } from "@/lib/prisma";
 import { revalidatePath } from "next/cache";
 
-/**
- * Memvalidasi dan menormalisasi data buku dari FormData sebelum dikirim ke Prisma.
- */
 function parseBookFormData(formData) {
   const title = String(formData.get("title") ?? "").trim();
   const author = String(formData.get("author") ?? "").trim();
@@ -36,9 +33,6 @@ function parseBookFormData(formData) {
   };
 }
 
-/**
- * 1. READ & SEARCH: Mengambil daftar buku, opsional difilter kata kunci dengan `contains`.
- */
 export async function getBooks(keyword) {
   const q = keyword?.trim();
 
@@ -56,9 +50,6 @@ export async function getBooks(keyword) {
   });
 }
 
-/**
- * 2. CREATE: Menyimpan data buku baru ke tabel Book di Supabase.
- */
 export async function createBook(formData) {
   const parsed = parseBookFormData(formData);
   if (!parsed.ok) {
@@ -80,9 +71,6 @@ export async function createBook(formData) {
   }
 }
 
-/**
- * 3. UPDATE: Memperbarui data buku yang sudah ada berdasarkan ID.
- */
 export async function updateBook(formData) {
   const id = Number(formData.get("id"));
   if (!Number.isInteger(id) || id <= 0) {
@@ -110,9 +98,6 @@ export async function updateBook(formData) {
   }
 }
 
-/**
- * 3b. UPDATE STATUS: Mengubah status ketersediaan (Boolean) secara cepat.
- */
 export async function toggleBookAvailability(formData) {
   const id = Number(formData.get("id"));
   const nextStatus = String(formData.get("nextAvailable")) === "true";
@@ -139,9 +124,6 @@ export async function toggleBookAvailability(formData) {
   }
 }
 
-/**
- * 4. DELETE: Menghapus data buku secara permanen berdasarkan ID.
- */
 export async function deleteBook(formData) {
   const id = Number(formData.get("id"));
   if (!Number.isInteger(id) || id <= 0) {

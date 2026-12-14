@@ -33,7 +33,6 @@ async function CatalogPanel({ searchParams }) {
 
   return (
     <div className="space-y-4">
-      {/* Ringkasan Statistik */}
       <div className="grid grid-cols-3 gap-3">
         <div className="rounded-xl border border-slate-200 bg-white px-4 py-3 shadow-sm">
           <p className="text-xl font-bold text-slate-900">{books.length}</p>
@@ -51,7 +50,6 @@ async function CatalogPanel({ searchParams }) {
         </div>
       </div>
 
-      {/* Formulir Pencarian (Prisma findMany + contains) */}
       <form
         method="GET"
         action="/"
@@ -166,14 +164,12 @@ export default function HomePage({ searchParams }) {
       </header>
 
       <main className="mx-auto grid max-w-5xl grid-cols-1 gap-6 px-4 py-8 sm:px-6 lg:grid-cols-12">
-        {/* Kolom Kiri: Formulir Tambah Buku (CREATE) */}
         <aside className="lg:col-span-4">
           <div className="lg:sticky lg:top-6">
             <CreateBookForm />
           </div>
         </aside>
 
-        {/* Kolom Kanan: Pencarian & Daftar Katalog (READ, SEARCH, UPDATE, DELETE) */}
         <section className="lg:col-span-8">
           <Suspense fallback={<CatalogFallback />}>
             <CatalogPanel searchParams={searchParams} />
